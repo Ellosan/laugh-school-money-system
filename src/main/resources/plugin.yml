@@ -1,0 +1,25 @@
+name: LaughSchoolMoney
+version: '${project.version}'
+main: com.laughschool.money.MoneyPlugin
+api-version: '1.21'
+description: Money system with a public player market.
+author: LaughSchool
+
+commands:
+  sell:
+    description: Put the item you are holding up for sale on the public market.
+    usage: /sell <price each> [amount]
+  pay:
+    description: Send money to another player.
+    usage: /pay <player> <amount>
+  market:
+    description: Open the public market. Click items to buy them.
+    usage: /market [page]
+    aliases: [shop]
+  buy:
+    description: Buy items from the market by name (cheapest listings first).
+    usage: /buy <item> <amount|all>
+  balance:
+    description: Check your (or another player's) balance.
+    usage: /balance [player]
+    aliases: [bal, money]

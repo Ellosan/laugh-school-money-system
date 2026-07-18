@@ -1,0 +1,5 @@
+# Balance every player starts with the first time they are seen.
+starting-balance: 100.0
+
+# Symbol shown in front of money amounts.
+currency-symbol: "$"
