@@ -4,6 +4,12 @@ on:
   push:
     tags:
       - 'v*'
+  workflow_dispatch:
+    inputs:
+      version:
+        description: 'Release tag to create (e.g. v1.0.0)'
+        required: true
+        default: 'v1.0.0'
 
 permissions:
   contents: write
@@ -28,7 +34,8 @@ jobs:
       - name: Create GitHub release
         uses: softprops/action-gh-release@v2
         with:
-          name: LaughSchoolMoney ${{ github.ref_name }}
+          tag_name: ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
+          name: LaughSchoolMoney ${{ github.event_name == 'workflow_dispatch' && inputs.version || github.ref_name }}
           files: target/LaughSchoolMoney-*.jar
           generate_release_notes: true
           fail_on_unmatched_files: true
