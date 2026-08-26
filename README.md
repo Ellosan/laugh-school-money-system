@@ -1,4 +1,4 @@
-# LaughSchoolMoney
+# LaughSchoolMoney - Old open-source system (Read-only, we dont accept pull requests anymore)
 
 A money system plugin for **Paper 1.21.11** with a public player-driven market.
 Every player starts with a configurable balance, can sell the item they are
