@@ -40,3 +40,5 @@ mvn package
 
 The plugin jar is written to `target/LaughSchoolMoney-1.0.0.jar`. Drop it into
 your Paper 1.21.11 server's `plugins/` folder and restart.
+
+## Laugh School SMP now uses EcoSTG. Check it out! [EcoSTG on CurseForge](https://www.curseforge.com/minecraft/bukkit-plugins/ecostg)
